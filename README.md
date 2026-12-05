@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2238,100:1f5fad&height=200&section=header&text=Bhumit%20Pal&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=XR%20%2F%20Game%20Developer&descAlignY=58&descSize=20" alt="Bhumit Pal - XR / Game Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2238,100:1f5fad&height=200&section=header&text=Bhumit%20Pal&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=XR%20%2F%20Game%20Developer&descAlignY=58&descSize=20" alt="Bhumit Pal - Game Developer" />
 </p>
 
 <p align="center">
