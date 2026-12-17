@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://bhumitpal.com/"><img src="https://img.shields.io/badge/Portfolio-bhumitpal.com-FFD23D?style=for-the-badge" alt="Portfolio: bhumitpal.com" /></a>
   <a href="https://www.linkedin.com/in/bhumitpal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://unrealnirvana.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
   <a href="https://www.youtube.com/@GameFeelClinic"><img src="https://img.shields.io/badge/Game_Feel_Clinic-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube: Game Feel Clinic" /></a>
   <a href="mailto:palbhumit11@gmail.com"><img src="https://img.shields.io/badge/Email-163853?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -53,7 +53,7 @@ Client work at Xpan Interactive. I was **Lead Programmer & Designer** on each on
 | **LIFE 2.0** | A first-person survival-horror puzzle game, built around an AI system synced to character animation. My solo final project at ISI Montréal. | Windows | [itch.io](https://unrealnirvana.itch.io/life) |
 | **The Un-Repairable Tower** | A fast reaction puzzle game made with a jam team for Global Game Jam 2020, theme "repair". Published by SaiGo. | Web browser (HTML5) | [Play on itch.io](https://saigo.itch.io/the-unrepairable-tower) |
 
-More on [itch.io](https://unrealnirvana.itch.io/).
+More of my work at [bhumitpal.com](https://bhumitpal.com/).
 
 ## Skills
 
@@ -88,9 +88,9 @@ More on [itch.io](https://unrealnirvana.itch.io/).
 
 Open to XR, Unity and Game Developer roles in Toronto, hybrid or remote.
 
+- Portfolio: [bhumitpal.com](https://bhumitpal.com/)
 - Email: [palbhumit11@gmail.com](mailto:palbhumit11@gmail.com)
 - LinkedIn: [linkedin.com/in/bhumitpal](https://www.linkedin.com/in/bhumitpal/)
-- Games: [unrealnirvana.itch.io](https://unrealnirvana.itch.io/)
 - YouTube: [Game Feel Clinic](https://www.youtube.com/@GameFeelClinic)
 
 <p align="center">
